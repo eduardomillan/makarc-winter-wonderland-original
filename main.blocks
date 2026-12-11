@@ -1,0 +1,52 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="YoXggt6]dxlOG^sNvcD_">snowflake</variable><variable id="T1sK1Nj}bi9hHrE,+YGt">mySprite</variable></variables><block type="gameinterval" id="s8`k.:5aCoa~snFqa)$z" x="0" y="0"><value name="period"><shadow type="timePicker" id=",_.4NqRj}fM2.o;aBLpz"><field name="ms">300</field></shadow></value><statement name="HANDLER"><block type="variables_set" id="@0}CUl;U;|+r2Y^F%cTJ"><field name="VAR" id="YoXggt6]dxlOG^sNvcD_">snowflake</field><value name="VALUE"><shadow type="math_number" id="SU=nN:!P+QMQ;MHa+fG@"><field name="NUM">0</field></shadow><block type="spritescreateprojectilefromside" id="33xS-DGJ#|l0!Yk)wNSY"><value name="img"><shadow type="screen_image_picker" id="6uu}UL_{=JRGnu)2pEtz"><field name="img">assets.image`snowflake1`</field><data>{"commentRefs":[],"fieldData":{"img":"myImages.image1"}}</data></shadow><block type="choose_random_from_array" id=".e:LI]`g^F5dgY{d_]Fv"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="choice1"><shadow type="screen_image_picker" id="VF?u^Y5t$!6=G.PC2-(*"><field name="img">assets.image`snowflake2`</field><data>{"commentRefs":[],"fieldData":{"img":"myImages.1qgJh3b$ojKWbr4|f2yE_img"}}</data></shadow></value><value name="choice2"><shadow type="screen_image_picker" id="qj-:j)q(Dx)wFV`EFNWy"><field name="img">assets.image`snowflake1`</field><data>{"commentRefs":[],"fieldData":{"img":"myImages.image1"}}</data></shadow></value><value name="choice3"><shadow type="screen_image_picker" id="cH`d$qGbt6TG4:_V=;i8"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="choice4"><shadow type="screen_image_picker" id="aZk|j!,NAdW4V[uOjhAd"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="choice5"><shadow type="screen_image_picker" id="KrhWp~BGrg;BbJj(Y+nX"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value></block></value><value name="vx"><shadow type="spriteSpeedPicker" id="mFHgK00qya5.4YOzeQ:9"><field name="speed">50</field></shadow><block type="device_random" id="y(web12pj|]mfqUYs!Iv"><value name="min"><shadow type="math_number" id="%iN=%w6xVrh[m{xRAbNz"><field name="NUM">-125</field></shadow></value><value name="limit"><shadow type="math_number" id="^O?IKrJ#iVG6G$0CYD,="><field name="NUM">125</field></shadow></value></block></value><value name="vy"><shadow type="spriteSpeedPicker" id="~Y=;jXFzvbW4(Mi*nQ6b"><field name="speed">0</field></shadow></value></block></value><next><block type="Sprite_blockCombine_set" id="W.3L,{J|NSWgR^HtcP83"><field name="property">Sprite.y@set</field><value name="mySprite"><block type="variables_get" id="ak5~uMFpx=vDsD%V?xqi"><field name="VAR" id="YoXggt6]dxlOG^sNvcD_">snowflake</field></block></value><value name="value"><shadow type="math_number" id="pein}XDM;m,^mZ}{HG$F"><field name="NUM">0</field></shadow><block type="device_random" id="}gas,Qo],L^pm{oH,LK?"><value name="min"><shadow type="math_number" id="Pc8E3Qz;jI#0!B]IgYD|"><field name="NUM">30</field></shadow></value><value name="limit"><shadow type="math_number" id="Iyr:1%4Ga2S|1NIq[U9T"><field name="NUM">80</field></shadow></value></block></value></block></next></block></statement></block></xml>
